@@ -61,27 +61,40 @@ form {
   align-items: center;
 }
 
+.inputContainer {
+  margin-bottom: 1vh;
+}
+
 .inputField {
-  padding: 0.8vh 1.4vw;
+  padding: 1.2vh 1.2vw;
   width: 15vw;
   border-width: 1px;
   border-color: rgba(30, 20, 10, 0.4);
   border-style: solid;
   border-radius: 0.5vh;
-  margin-bottom: 1vh;
+}
+
+.errorMsg {
+  font-family: Nunito;
+  color: red;
+  font-size: 1.8vh;
+  margin: 0.8vh 0 1vh 0;
 }
 
 .submit {
   background-color: rgb(255, 121, 0);
-  padding: 1vh 1vw;
+  padding: 1vh 6vw;
   font-family: Nunito;
   color: white;
   font-size: 1.8vh;
   font-weight: 600;
   border-width: 0;
   border-radius: 0.5vh;
-  width: 10vw;
   margin-top: 3vh;
+}
+
+.submit:active{
+  padding: 0.8vh 5vw;
 }
 
 .formContent p a {
