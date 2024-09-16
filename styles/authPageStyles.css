@@ -1,0 +1,91 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  display: flex;
+  justify-content: center;
+  height: 100vh;
+  width: 100vw;
+  align-items: center;
+  background-color: white;
+}
+
+.container {
+  display: flex;
+  flex-direction: row;
+  height: 60vh;
+  width: 60vw;
+  padding: 1vh;
+  background-color: white;
+  border-radius: 0.5vh;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+}
+
+img {
+  height: 60vh;
+  width: 30vw;
+  object-fit: cover;
+  border-radius: 0.5vh;
+}
+
+.formContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  height: 60vh;
+  width: 30vw;
+  margin-left: 1vh;
+}
+
+.logo {
+  font-family: Smythe;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+  text-decoration: underline;
+}
+h2 {
+  font-family: Nunito;
+  font-size: 3vh;
+  color: rgb(30, 20, 10);
+  margin-bottom: 3vh;
+}
+
+.formContent p {
+  font-family: Nunito;
+  size: 1vh;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.inputField {
+  padding: 0.8vh 1.4vw;
+  width: 15vw;
+  border-width: 1px;
+  border-color: rgba(30, 20, 10, 0.4);
+  border-style: solid;
+  border-radius: 0.5vh;
+  margin-bottom: 1vh;
+}
+
+.submit {
+  background-color: rgb(255, 121, 0);
+  padding: 1vh 1vw;
+  font-family: Nunito;
+  color: white;
+  font-size: 1.8vh;
+  font-weight: 600;
+  border-width: 0;
+  border-radius: 0.5vh;
+  width: 10vw;
+  margin-top: 3vh;
+}
+
+.formContent p a {
+  color: rgb(30, 20, 10);
+  font-weight: 700;
+  text-decoration: underline;
+}
