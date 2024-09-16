@@ -1,0 +1,74 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  background-color: rgb(255, 121, 0);
+  padding: 1vh;
+  margin: 0;
+}
+
+.container {
+    display: flex;
+    flex-direction: column;
+    background-color: white;
+    height: 98vh;
+    width: 100vw - 2vh;
+    border-radius: 0.5vh;
+}
+
+.headerBar {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: center;
+  position: relative;
+}
+
+.logo {
+  font-family: Smythe;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+  text-decoration: underline;
+  position: absolute;
+  left: 3vw;
+}
+
+.headerBar h1 {
+  font-family: Nunito;
+  color: rgb(30, 20, 10);
+  font-size: 6vh;
+}
+
+.cardContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0 3vw;
+  height: 60vh;
+}
+
+.card {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border-radius: 0.5vh;
+  height: 25vh;
+  width: 15vw;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+  text-decoration: none;
+  padding: 0 1vw;
+}
+
+.card:active {
+  height: 23vh;
+  width: 16vw;
+}
+
+.card h3 {
+  font-family: Nunito;
+  font-size: 3vh;
+  color: rgb(30, 20, 10);
+  text-align: center;
+}

@@ -25,9 +25,9 @@
                     $_SESSION['admin_user_name'] = $row['user_name'];
                     $_SESSION['admin_id'] = $row['admin_id'];
                     $_SESSION["admin_loggedIn"] = TRUE;
-                }
 
-                header('Location: ./adminDashboardOverview.php');
+                    header('Location: ./adminDashboardOverview.php');
+                }
 
             } else if (mysqli_num_rows($result) === 0) {
                 $invalidLoginErr = "Invalid username or password";
