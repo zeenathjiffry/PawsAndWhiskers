@@ -42,6 +42,8 @@
             } 
         }
     }
+
+    $conn->close();
 ?>
 
 <!DOCTYPE html>

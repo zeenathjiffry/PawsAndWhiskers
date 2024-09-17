@@ -4,6 +4,60 @@
     }
 
     include('../utils/adminRedirect.php');
+    include '../config/db_connect.php';
+
+    $maxId = 0;
+    $sql1 = 'SELECT pet_id FROM pets';
+    $result = $conn->query($sql1);
+
+if ($result) {
+    
+    while ($row = $result->fetch_assoc()) {
+        if ($row['pet_id'] > $maxId) {
+            $maxId = $row['pet_id'];
+        }
+    }
+}
+
+    if (isset($_POST['submit'])) {
+        $id = $maxId + 1;
+        $name = trim($_POST['name']);
+        $type = trim($_POST['type']);
+        $estAge = trim($_POST['estAge']);
+        $gender = $_POST['gender'];
+        $description = trim($_POST['description']);
+        $rescuedDate = trim($_POST['rescuedDate']);
+        $adopted = $_POST['adopted'];
+        $underTreatment = $_POST['underTreatment'];
+        $deceased = $_POST['deceased'];
+
+        $imagePath = '';
+        if (isset($_FILES['image']) && $_FILES['image']['error'] == UPLOAD_ERR_OK) {
+            $targetDir = "../uploads/";
+            $fileType = strtolower(pathinfo($_FILES['image']['name'], PATHINFO_EXTENSION));
+            $targetImageFile = $targetDir . $id . '__display_image.' . $fileType;
+
+            $imageUploadStatus = move_uploaded_file($_FILES['image']['tmp_name'], $targetImageFile);
+
+            if (!$imageUploadStatus) {
+                echo "Error uploading image";
+                $conn->close();
+            } else {
+                $sql2 = "INSERT INTO pets 
+                        (pet_id, name, type, gender, estAge, description, rescued_date, adopted, under_treatment, deceased, image_path)
+                        VALUES 
+                        ('$id', '$name', '$type', '$gender', '$estAge', '$description', '$rescuedDate', '$adopted', '$underTreatment', '$deceased', '$targetImageFile')";
+                
+                $queryStatus = $conn->query($sql2);
+
+                if (!($queryStatus === TRUE)) {
+                    echo "Error: " . $sql2 . "<br>" . $conn->error;
+                }
+            }
+        }
+    } 
+
+    $conn->close();
 ?>
 
 <!DOCTYPE html>
@@ -31,7 +85,8 @@
             <img src="../images/petRegistrationImage.jpg" alt="Pet registration image">
             <div class="formContent">
                 <h1>Pet Registration</h1>
-                <form action="./addNewPet.php" method="POST">
+                <span id="errMsg"></span>
+                <form action="./addNewPet.php" method="POST" onsubmit="return validateForm()" enctype="multipart/form-data">
                     <div class="horizontalContainer">
                         <div class="inputContainer">
                             <label for="name" class="formLabel">Name</label>
@@ -55,14 +110,14 @@
                         <div class="inputContainer">
                             <p class="radioBtnTitle" class="formLabel">Gender</p>
                             <div class="radioBtnContainer">
-                                <input type="radio" name="gender" id="male">
+                                <input type="radio" name="gender" id="male" value="male">
                                 <label for="male">Male</label>
-                                <input type="radio" name="gender" id="female">
+                                <input type="radio" name="gender" id="female" value="female">
                                 <label for="male">Female</label>
                             </div>
                         </div>
                     </div>
-                    <div class="textAreaContainer">
+                    <div class="singleElementContainer">
                         <label for="description" class="formLabel">Description</label>
                         <textarea name="description" id="description"></textarea>
                     </div>
@@ -74,10 +129,10 @@
                         <div class="inputContainer">
                             <p class="radioBtnTitle" class="formLabel">Adopted</p>
                             <div class="radioBtnContainer">
-                                <input type="radio" name="adopted" id="yes">
-                                <label for="yes">Yes</label>
-                                <input type="radio" name="adopted" id="no">
-                                <label for="no">No</label>
+                                <input type="radio" name="adopted" id="yes1" value="yes">
+                                <label for="yes1">Yes</label>
+                                <input type="radio" name="adopted" id="no1" value="no">
+                                <label for="no1">No</label>
                             </div>
                        </div>
                     </div>
@@ -85,21 +140,25 @@
                         <div class="inputContainer">
                             <p class="radioBtnTitle" class="formLabel">Under treatment</p>
                             <div class="radioBtnContainer">
-                                <input type="radio" name="underTreatment" id="yes">
-                                <label for="yes">Yes</label>
-                                <input type="radio" name="underTreatment" id="no">
-                                <label for="no">No</label>
+                                <input type="radio" name="underTreatment" id="yes2" value="yes">
+                                <label for="yes2">Yes</label>
+                                <input type="radio" name="underTreatment" id="no2" value="no">
+                                <label for="no2">No</label>
                             </div>
                         </div>
                         <div class="inputContainer">
                             <p class="radioBtnTitle" class="formLabel">Deceased</p>
                             <div class="radioBtnContainer">
-                                <input type="radio" name="deceased" id="yes">
-                                <label for="yes">Yes</label>
-                                <input type="radio" name="deceased" id="no">
-                                <label for="no">No</label>
+                                <input type="radio" name="deceased" id="yes3" value="yes">
+                                <label for="yes3">Yes</label>
+                                <input type="radio" name="deceased" id="no3" value="no">
+                                <label for="no3">No</label>
                             </div>
                         </div>
+                    </div>
+                    <div class="singleElementContainer" style="margin-bottom: 1vh;">
+                        <label for="image" class="formLabel">Pet image</label>
+                        <input type="file" name="image" id="image" class="imagePick">
                     </div>
                     <div class="submitBtnContainer">
                         <input type="submit" value="Add new pet" class="btn" name="submit">
@@ -108,5 +167,6 @@
             </div>
         </div>
     </div>
+    <script src="../utils/addNewPetFormValidation.js"></script>
 </body>
 </html>
