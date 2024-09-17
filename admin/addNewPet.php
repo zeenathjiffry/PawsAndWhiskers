@@ -102,7 +102,7 @@
                         </div>
                     </div>
                     <div class="submitBtnContainer">
-                        <input type="submit" value="Add new pet" class="submit" name="submit">
+                        <input type="submit" value="Add new pet" class="btn" name="submit">
                     </div>
                 </form>
             </div>

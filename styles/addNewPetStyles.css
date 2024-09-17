@@ -190,9 +190,9 @@ textarea {
   width: 100%;
 }
 
-.submit {
+.btn {
   background-color: rgb(255, 121, 0);
-  padding: 1vh 10vw;
+  padding: 1vh 8vw;
   font-family: Nunito;
   color: white;
   font-size: 1.8vh;
@@ -202,6 +202,6 @@ textarea {
   margin-top: 3vh;
 }
 
-.submit:active{
+.btn:active{
   padding: 0.8vh 5vw;
 }
