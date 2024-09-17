@@ -24,7 +24,7 @@
                 if ($row['user_name'] === $name && $row['password'] === $password) {
                     $_SESSION['admin_user_name'] = $row['user_name'];
                     $_SESSION['admin_id'] = $row['admin_id'];
-                    $_SESSION["admin_loggedIn"] = TRUE;
+                    $_SESSION["admin_logged_in"] = TRUE;
 
                     header('Location: ./adminDashboardOverview.php');
                 }

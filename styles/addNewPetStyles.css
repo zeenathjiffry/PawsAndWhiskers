@@ -1,0 +1,207 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  background-color: rgb(255, 121, 0);
+  padding: 1vh;
+  margin: 0;
+}
+
+.container1 {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  height: 96vh;
+  width: calc(100vw - 4vh);
+  border-radius: 0.5vh;
+  padding: 1vh;
+}
+
+.navigationBarContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  background-color: rgb(255, 121, 0);
+  border-radius: 0.5vh;
+  height: 5vh;
+  width: calc(100vw - 14vh);
+  padding: 0 3vw;
+  margin-bottom: 1vh;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+}
+
+.navigationBarContainer h3 {
+  font-family: Smythe;
+  font-size: 3vh;
+  color: rgb(30, 20, 10) ;
+  text-decoration: underline;
+}
+
+.navigationBarContainer ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  gap: 2vw;
+}
+
+.navigationBarContainer ul a {
+  text-decoration: none;
+  font-family: Nunito;
+  font-size: 2vh;
+  color: white;
+}
+
+.container2 {
+  display: flex;
+  flex-direction: row;
+  width: calc(100vw - 6vh);
+  height: 88vh;
+  border-radius: 0.5vh;
+  padding: 1vh;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+}
+
+img {
+  height: 88vh;
+  width: 36vw;
+  border-radius: 0.5vh;
+  object-fit: cover;
+}
+
+.formContent {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.container2 h1 {
+  font-family: Nunito;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+}
+
+form {
+  /* background-color: red; */
+  width: 45vw;
+}
+
+.horizontalContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  width: 100%; 
+  margin-bottom: 3vh;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  width: 50%;
+}
+
+.formLabel {
+  font-family: Nunito;
+  font-size: 2vh;
+  color: black;
+  margin-bottom: 1vh;
+}
+
+p {
+  font-family: Nunito;
+  font-size: 2vh;
+  color: black;
+  margin: 0 0 1vh 0;
+}
+
+.textInput {
+  padding: 0 1.2vw;
+  width: 80%;
+  height: 4vh;
+  border-width: 1px;
+  border-color: rgba(30, 20, 10, 0.4);
+  border-style: solid;
+  border-radius: 0.5vh;
+  font-family: Nunito;
+  font-size: 1.7vh;
+  color: black;
+}
+
+select {
+  width: 90%;
+  height: 4vh;
+  border-width: 1px;
+  border-color: rgba(30, 20, 10, 0.4);
+  border-style: solid;
+  border-radius: 0.5vh;
+  font-family: Nunito;
+  font-size: 1.7vh;
+  color: black;
+}
+
+option {
+  font-family: Nunito;
+  font-size: 1.7vh;
+  color: black;
+}
+
+.radioBtnContainer {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+}
+
+.textAreaContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  margin-bottom: 3vh;
+}
+
+textarea {
+  padding: 1vh 1.2vw;
+  width: 90%;
+  height: 10vh;
+  border-width: 1px;
+  border-color: rgba(30, 20, 10, 0.4);
+  border-style: solid;
+  border-radius: 0.5vh;
+  font-family: Nunito;
+  font-size: 1.7vh;
+  color: black;
+}
+
+.radioBtnContainer label {
+  font-family: Nunito;
+  font-size: 1.7vh;
+  color: black;
+}
+
+.submitBtnContainer {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+}
+
+.submit {
+  background-color: rgb(255, 121, 0);
+  padding: 1vh 10vw;
+  font-family: Nunito;
+  color: white;
+  font-size: 1.8vh;
+  font-weight: 600;
+  border-width: 0;
+  border-radius: 0.5vh;
+  margin-top: 3vh;
+}
+
+.submit:active{
+  padding: 0.8vh 5vw;
+}

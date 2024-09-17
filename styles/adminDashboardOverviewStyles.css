@@ -63,12 +63,11 @@ body {
 
 .card:active {
   height: 23vh;
-  width: 16vw;
 }
 
 .card h3 {
   font-family: Nunito;
   font-size: 3vh;
-  color: rgb(30, 20, 10);
+  color: black;
   text-align: center;
 }
