@@ -1,0 +1,19 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  background-color: rgb(255, 121, 0);
+  padding: 1vh;
+  margin: 0;
+}
+
+img {
+    height: 98vh;
+    width: calc(100vw - 2vh);
+    border-radius: 0.5vh;
+    object-fit: cover;
+    z-index: -1;
+    position: absolute;
+    top: 1vh;
+    left: 1vh;
+}

@@ -4,7 +4,7 @@
     }
 
     include('../utils/adminRedirect.php');
-    include '../config/db_connect.php';
+    include('../config/db_connect.php');
 
     $maxId = 0;
     $sql1 = 'SELECT pet_id FROM pets';
@@ -67,6 +67,7 @@ if ($result) {
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Pet Registration</title>
     <link rel="stylesheet" href="../styles/addNewPetStyles.css" type="text/css">
+    <link rel="stylesheet" href="../styles/navigationBarStyles.css" type="text/css">
 </head>
 <body>
     <div class="container1">

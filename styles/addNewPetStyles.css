@@ -18,43 +18,6 @@ body {
   padding: 1vh;
 }
 
-.navigationBarContainer {
-  display: flex;
-  flex-direction: row;
-  justify-content: space-between;
-  align-items: center;
-  background-color: rgb(255, 121, 0);
-  border-radius: 0.5vh;
-  height: 5vh;
-  width: calc(100vw - 14vh);
-  padding: 0 3vw;
-  margin-bottom: 1vh;
-  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
-}
-
-.navigationBarContainer h3 {
-  font-family: Smythe;
-  font-size: 3vh;
-  color: rgb(30, 20, 10) ;
-  text-decoration: underline;
-}
-
-.navigationBarContainer ul {
-  list-style-type: none;
-  display: flex;
-  flex-direction: row;
-  align-items: center;
-  justify-content: space-between;
-  gap: 2vw;
-}
-
-.navigationBarContainer ul a {
-  text-decoration: none;
-  font-family: Nunito;
-  font-size: 2vh;
-  color: white;
-}
-
 #errMsg {
   font-family: Nunito;
   font-size: 3vh;
