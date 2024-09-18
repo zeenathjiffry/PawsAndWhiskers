@@ -31,7 +31,7 @@
             <li><a href="./adopt.php">Adopt</a></li>
             <li><a href="./submit.php">Submit</a></li>
             <li><a href="./help.php">Help</a></li>
-            <li><a href="profile.php">Profile</a></li>
+            <li><a href="./logout.php">Logout</a></li>
         </ul>
     </div>
     <img src="../images/homePageImage.jpg" alt="Home page image">

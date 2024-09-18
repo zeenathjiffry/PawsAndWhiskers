@@ -27,9 +27,9 @@
                 <img src="../icons/group.svg" alt="Add circle icon" class="cardIcon">
                 <h3 class="cardTitle">User Management</h3>
             </a>
-            <a href="./reviewManagement.php" class="card">
-                <img src="../icons/document.svg" alt="Add circle icon" class="cardIcon">
-                <h3 class="cardTitle">Review Management</h3>
+            <a href="./petManagement.php" class="card">
+                <img src="../icons/pet.svg" alt="Add circle icon" class="cardIcon">
+                <h3 class="cardTitle">Pet Management</h3>
             </a>
             <a href="./adminManagement.php" class="card">
                 <img src="../icons/person_add.svg" alt="Add circle icon" class="cardIcon">

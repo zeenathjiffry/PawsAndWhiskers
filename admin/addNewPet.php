@@ -76,8 +76,8 @@ if ($result) {
            <ul class="navigationBar">
                 <li><a href="./adminDashboardOverview.php">Overview</a></li>
                 <li><a href="./addNewPet.php">Add new pet</a></li>
+                <li><a href="./petManagement.php">Pet management</a></li>
                 <li><a href="./userManagement.php">User management</a></li>
-                <li><a href="./reviewManagement.php">Review management</a></li>
                 <li><a href="./adminManagement.php">Admin management</a></li>
                 <li><a href="./adminLogout.php">Logout</a></li>
            </ul>

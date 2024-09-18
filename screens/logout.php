@@ -60,13 +60,13 @@
                 <li><a href="./adopt.php">Adopt</a></li>
                 <li><a href="./submit.php">Submit</a></li>
                 <li><a href="./help.php">Help</a></li>
-                <li><a href="profile.php">Profile</a></li>
+                <li><a href="./logout.php">Logout</a></li>
             </ul>
         </div>
         <div class="subContainer">
             <img src="../images/userLogoutPageImage.jpg" alt="Login page image" />
             <div class="content">
-                <h1>User profile</h1>
+                <h1>User information</h1>
                 <div class="userDataContainer">
                     <p class="userData"><span class="userDataField">Username: </span><?php echo $userData['username']; ?></p>
                     <p class="userData"><span class="userDataField">Date joined: </span><?php echo $userData['date']; ?></p>

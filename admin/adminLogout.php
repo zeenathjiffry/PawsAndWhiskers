@@ -58,8 +58,8 @@
            <ul class="navigationBar">
                 <li><a href="./adminDashboardOverview.php">Overview</a></li>
                 <li><a href="./addNewPet.php">Add new pet</a></li>
+                <li><a href="./petManagement.php">Pet management</a></li>
                 <li><a href="./userManagement.php">User management</a></li>
-                <li><a href="./reviewManagement.php">Review management</a></li>
                 <li><a href="./adminManagement.php">Admin management</a></li>
                 <li><a href="./adminLogout.php">Logout</a></li>
            </ul>
@@ -67,7 +67,7 @@
         <div class="subContainer">
             <img src="../images/adminLogoutImage.jpg" alt="Login page image" />
             <div class="content">
-                <h1>Admin user info</h1>
+                <h1>Admin user information</h1>
                 <div class="userDataContainer">
                     <p class="userData"><span class="userDataField">Username: </span><?php echo $userData['username']; ?></p>
                     <p class="userData"><span class="userDataField">Date joined: </span><?php echo $userData['date']; ?></p>
