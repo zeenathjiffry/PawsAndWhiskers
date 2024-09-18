@@ -14,6 +14,7 @@
         .navigationBarContainer {
             background-color: rgba(255, 255, 255, 0);
             box-shadow: none;
+            margin-top: 1vh;
         }
 
         .navigationBarContainer ul a {

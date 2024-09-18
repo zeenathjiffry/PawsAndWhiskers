@@ -1,0 +1,115 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: rgb(255, 121, 0);
+  padding: 1vh;
+  margin: 0;
+}
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  height: 96vh;
+  width: calc(100vw - 4vh);
+  border-radius: 0.5vh;
+  padding: 1vh;
+}
+
+.subContainer {
+  display: flex;
+  flex-direction: row;
+  width: calc(100vw - 6vh);
+  height: 88vh;
+  border-radius: 0.5vh;
+  padding: 1vh;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+}
+
+img {
+  height: 88vh;
+  width: 36vw;
+  border-radius: 0.5vh;
+  object-fit: cover;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.content h1 {
+  font-family: Nunito;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+  margin: 6vh 0 1.5vh 0;
+}
+
+form {
+  width: 30vw;
+}
+
+.userData {
+  font-family: Nunito;
+  font-size: 2.5vh;
+  color: black;
+}
+
+.userDataField {
+  font-weight: 700;
+}
+
+.inputContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+
+.inputContainer label {
+  font-family: Nunito;
+  font-size: 2.5vh;
+  color: black;
+}
+
+#password {
+  padding: 0 1.2vw;
+  width: 60%;
+  height: 4vh;
+  border-width: 1px;
+  border-color: rgba(30, 20, 10, 0.4);
+  border-style: solid;
+  border-radius: 0.5vh;
+  font-family: Nunito;
+  font-size: 1.7vh;
+  color: black;
+}
+
+.btnContainer {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  margin-top: 5vh;
+}
+
+.submit {
+  background-color: red;
+  padding: 1vh 8vw;
+  font-family: Nunito;
+  color: white;
+  font-size: 1.8vh;
+  font-weight: 600;
+  border-width: 0;
+  border-radius: 0.5vh;
+  margin-top: 2vh;
+}
+
+.submit:active {
+  padding: 0.8vh 5vw;
+}
