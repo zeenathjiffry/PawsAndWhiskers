@@ -1,0 +1,5 @@
+admin pages: dashboard and pet data handing -> Chethaka 
+admin pages: user management, admin management, admin logout -> Oketha 
+auth pages and welcome page -> Dulmi
+home page and adopt page -> Zeenath
+help page, logout page, submit page -> Nethmini

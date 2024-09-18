@@ -47,7 +47,7 @@
             <h1 class="logo">Paws and Whiskers</h1>
             <h2>Welcome Back</h2>
             <p id="errMsg"><?php echo $errMsgPhp; ?></p>
-            <form action="./login.php" method="POST">
+            <form action="./login.php" onsubmit="return authFormValidation()" method="POST">
                 <input type="text" class="inputField" name="username" placeholder="Enter username" id="username"><br>
                 <input type="password" class="inputField" name="password" placeholder="Password" id="password"><br>
                 <input type="submit" class="submit" name="submit" value="Login">
