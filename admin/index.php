@@ -2,8 +2,8 @@
     session_start();
 
     if(isset($_SESSION["admin_logged_in"]) && $_SESSION["admin_logged_in"] == TRUE) {
-        include('./adminDashboardOverview.php');
+        header('Location: ./adminDashboardOverview.php');
     } else {
-        include('./adminLogin.php');
+        header('Location: ./adminLogin.php');
     }
 ?>

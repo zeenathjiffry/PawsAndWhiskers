@@ -1,8 +1,4 @@
 <?php
-    if (session_status() === PHP_SESSION_NONE) {
-        session_start();
-    }
-
     include('../utils/adminRedirect.php');
     include('../config/db_connect.php');
 

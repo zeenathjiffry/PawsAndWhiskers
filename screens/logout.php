@@ -3,7 +3,9 @@
         session_start();
     }
 
+    include('../utils/redirect.php');
     include ('../config/db_connect.php');
+
     $errMsgPhp = '';
     $username = $_SESSION['username'];
     $userData = [
@@ -40,6 +42,8 @@
             $errMsgPhp = 'Invalid password, try again';
         }
     }
+
+    $conn->close();
 ?>
 
 <!DOCTYPE html>

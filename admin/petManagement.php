@@ -1,3 +1,3 @@
 <?php
-    echo "pet";
+    include('../utils/adminRedirect.php');
 ?>
