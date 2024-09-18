@@ -22,9 +22,11 @@
 
                 header("Location: ../screens/home.php");
             } else {
+                // valid username, invalid password
                 $errMsgPhp = "Invalid login, please try again";
             }
         } else {
+                // invalid username
                 $errMsgPhp = "Invalid login, please try again";
         }
     }
@@ -37,7 +39,6 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="../styles/authPageStyles.css"> 
-
 </head>
 <body>
    <div class="container">
@@ -45,7 +46,7 @@
         <div class="formContent">
             <h1 class="logo">Paws and Whiskers</h1>
             <h2>Welcome Back</h2>
-            <span id="errMsg"><?php echo $errMsgPhp; ?></span>
+            <p id="errMsg"><?php echo $errMsgPhp; ?></p>
             <form action="./login.php" method="POST">
                 <input type="text" class="inputField" name="username" placeholder="Enter username" id="username"><br>
                 <input type="password" class="inputField" name="password" placeholder="Password" id="password"><br>
