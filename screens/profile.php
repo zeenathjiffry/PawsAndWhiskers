@@ -47,7 +47,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Profile</title>
+    <title>Logout</title>
     <link rel="stylesheet" href="../styles/profilePageStyles.css"> 
     <link rel="stylesheet" href="../styles/navigationBarStyles.css" type="text/css">
 </head>
@@ -76,7 +76,7 @@
                 <form action="./profile.php" onsubmit="return authFormValidation()" method="POST">
                     <div class="inputContainer">
                         <label for="password">Password</label>
-                        <input type="password" name="password" placeholder="Password" id="password">
+                        <input type="password" name="password" placeholder="Enter password" id="password">
                     </div>
                     <div class="btnContainer">
                         <input type="submit" class="submit" name="submit" value="Logout">
