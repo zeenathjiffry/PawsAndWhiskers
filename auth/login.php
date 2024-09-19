@@ -19,6 +19,7 @@
             if ($row['user_name'] === $username && $row['password'] === $password) {
                 $_SESSION['loggedIn'] = TRUE;
                 $_SESSION['username'] = $row['user_name'];
+                $_SESSION['interested_pets'] = array();
 
                 header("Location: ../screens/home.php");
             } else {

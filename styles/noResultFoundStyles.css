@@ -1,0 +1,27 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+.noUsersCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+  width: 40vw;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+  border-radius: 0.5vh;
+  margin-top: 10vh;
+}
+
+.noUsersCard h3 {
+  font-family: Nunito;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+}
+
+.noUsersCard p {
+  font-family: Nunito;
+  font-size: 3vh;
+  color: black;
+  text-align: center;
+}

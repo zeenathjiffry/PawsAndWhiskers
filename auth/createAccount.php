@@ -31,6 +31,7 @@
             } {
                 $_SESSION['loggedIn'] = TRUE;
                 $_SESSION['username'] = $username;
+                $_SESSION['interested_pets'] = array();
 
                 header("Location: ../screens/home.php");
             }
