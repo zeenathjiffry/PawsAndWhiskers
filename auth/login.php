@@ -39,6 +39,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
     <link rel="stylesheet" href="../styles/authPageStyles.css"> 
+    <link rel="stylesheet" href="../styles/errMsgStyles.css"> 
 </head>
 <body>
    <div class="container">

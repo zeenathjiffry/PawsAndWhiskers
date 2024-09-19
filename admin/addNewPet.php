@@ -5,6 +5,7 @@
     $maxId = 0;
     $sql1 = 'SELECT pet_id FROM pets';
     $result = $conn->query($sql1);
+    $errMsgPhp = '';
 
 if ($result) {
     
@@ -13,8 +14,7 @@ if ($result) {
             $maxId = $row['pet_id'];
         }
     }
-}
-
+    
     if (isset($_POST['submit'])) {
         $id = $maxId + 1;
         $name = trim($_POST['name']);
@@ -26,8 +26,8 @@ if ($result) {
         $adopted = $_POST['adopted'];
         $underTreatment = $_POST['underTreatment'];
         $deceased = $_POST['deceased'];
-
         $imagePath = '';
+
         if (isset($_FILES['image']) && $_FILES['image']['error'] == UPLOAD_ERR_OK) {
             $targetDir = "../uploads/";
             $fileType = strtolower(pathinfo($_FILES['image']['name'], PATHINFO_EXTENSION));
@@ -36,8 +36,7 @@ if ($result) {
             $imageUploadStatus = move_uploaded_file($_FILES['image']['tmp_name'], $targetImageFile);
 
             if (!$imageUploadStatus) {
-                echo "Error uploading image";
-                $conn->close();
+                $errMsgPhp = "Error uploading image. Please try again later";
             } else {
                 $sql2 = "INSERT INTO pets 
                         (pet_id, name, type, gender, estAge, description, rescued_date, adopted, under_treatment, deceased, image_path)
@@ -47,11 +46,17 @@ if ($result) {
                 $queryStatus = $conn->query($sql2);
 
                 if (!($queryStatus === TRUE)) {
-                    echo "Error: " . $sql2 . "<br>" . $conn->error;
+                    $errMsgPhp = "Error: " . $conn->error;
                 }
             }
+        } else {
+            $errMsgPhp = 'Error uploading image. Please try agin later';
         }
     } 
+} else {
+    $errMsgPhp = "Can't access pet database. Please tye again later";
+}
+
 
     $conn->close();
 ?>
@@ -64,6 +69,7 @@ if ($result) {
     <title>Pet Registration</title>
     <link rel="stylesheet" href="../styles/addNewPetStyles.css" type="text/css">
     <link rel="stylesheet" href="../styles/navigationBarStyles.css" type="text/css">
+    <link rel="stylesheet" href="../styles/errMsgStyles.css"> 
 </head>
 <body>
     <div class="container1">
@@ -82,7 +88,7 @@ if ($result) {
             <img src="../images/petRegistrationImage.jpg" alt="Pet registration image">
             <div class="formContent">
                 <h1>Pet Registration</h1>
-                <span id="errMsg"></span>
+                <p id="errMsg" style="margin: 1vh 0 1vh 0;"><?php echo $errMsgPhp; ?></p>
                 <form action="./addNewPet.php" method="POST" onsubmit="return validateForm()" enctype="multipart/form-data">
                     <div class="horizontalContainer">
                         <div class="inputContainer">

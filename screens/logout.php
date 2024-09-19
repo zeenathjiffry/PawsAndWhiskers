@@ -1,8 +1,4 @@
 <?php
-    if (session_status() === PHP_SESSION_NONE) {
-        session_start();
-    }
-
     include('../utils/redirect.php');
     include ('../config/db_connect.php');
 
@@ -34,7 +30,7 @@
                 $_SESSION = array();
                 session_destroy();
 
-                header('Location: ../index.php');
+                header('Location: ../screens/notLoggedInDashboardStyles.php');
             } else {
                 $errMsgPhp = 'Invalid password, try again';
             }
@@ -52,8 +48,9 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Logout</title>
-    <link rel="stylesheet" href="../styles/profilePageStyles.css"> 
+    <link rel="stylesheet" href="../styles/logoutStyles.css"> 
     <link rel="stylesheet" href="../styles/navigationBarStyles.css" type="text/css">
+    <link rel="stylesheet" href="../styles/errMsgStyles.css"> 
 </head>
 <body>
     <div class="mainContainer">
@@ -77,7 +74,7 @@
                 </div>
                 <h1>Logout</h1>
                 <p id="errMsg"><?php echo $errMsgPhp; ?></p>
-                <form action="./profile.php" onsubmit="return authFormValidation()" method="POST">
+                <form action="./logout.php" onsubmit="return authFormValidation()" method="POST">
                     <div class="inputContainer">
                         <label for="password">Password</label>
                         <input type="password" name="password" placeholder="Enter password" id="password">

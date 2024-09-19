@@ -50,15 +50,6 @@ img {
   margin-bottom: 3vh;
 }
 
-#errMsg {
-  font-family: Nunito;
-  color: red;
-  font-size: 1.8vh;
-  font-weight: 700;
-  margin: 0 0 3vh 0;
-  padding: 0;
-}
-
 .formContent p {
   font-family: Nunito;
   size: 1vh;
