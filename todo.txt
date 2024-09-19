@@ -4,7 +4,7 @@
 4. admin navigation bar: review management -> pet management [>]
 5. redirection issue [X]
 6. add redirection to every page [X]
-7. user management []
+7. user management [X]
 8. admin management []
 9. pet management []
 10. help [X]
