@@ -67,7 +67,7 @@
             <h1>User management</h1>
             <form action="./userManagement.php" method="POSt" class="searchBarContainer" onsubmit="return searchValidation()">
                 <input type="text" name="search" placeholder="Search user" id="searchBox">
-                <input type="submit" name="submit" value="Search" id="searchBtn">
+                <input type="submit" name="submit" value="Search" class="btn">
             </form>
 
             <?php if (empty($users)): ?>
@@ -84,7 +84,7 @@
                     </div>
                     <div class="info">
                         <p><b>Username: </b><?php echo $user['user_name']; ?></p>
-                        <p><b>Date joined: </b><?php echo $user['date_joined']; ?></p>
+                        <p><b>Date joined: </b><?php echo date('Y-m-d', strtotime($user['date_joined'])); ?></p>
                         <form action="./userManagement.php" method="POST">
                             <input type="hidden" name="user_id" value="<?php echo $user['user_id']; ?>">
                             <input type="submit" value="Delete this user" name="delete" class="deleteBtn">
