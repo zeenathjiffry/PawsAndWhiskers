@@ -1,0 +1,150 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  background-color: rgb(255, 121, 0);
+  padding: 1vh;
+  margin: 0;
+}
+
+.mainContainer {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  width: calc(100vw - 4vh);
+  max-width: calc(100vw - 4vh);
+  height: auto;
+  border-radius: 0.5vh;
+  padding: 1vh;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+}
+
+.content h1 {
+  font-family: Nunito;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+  margin: 0 0 -1.5vh 0;
+}
+
+.searchBarContainer {
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+  margin: 4vh 0;
+  width: 35vw;
+}
+
+.searchBarContainer #searchBox {
+  padding: 1.2vh 1.2vw;
+  width: 22vw;
+  border-width: 1px;
+  border-color: rgba(30, 20, 10, 0.4);
+  border-style: solid;
+  border-radius: 0.5vh;
+}
+
+.btn {
+  background-color: rgb(255, 121, 0);
+  padding: 1.2vh 3vw;
+  font-family: Nunito;
+  color: white;
+  font-size: 1.8vh;
+  font-weight: 600;
+  border-width: 0;
+  border-radius: 0.5vh;
+}
+
+.btn:active {
+    padding: 1vh 2.5vw;
+}
+
+.searchBarContainer #searchBtn:active {
+  padding: 0.8vh 2vw;
+}
+.noUsersCard {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  height: 30vh;
+  width: 40vw;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+  border-radius: 0.5vh;
+  margin-top: 10vh;
+}
+
+.noUsersCard h3 {
+  font-family: Nunito;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+}
+
+.noUsersCard p {
+  font-family: Nunito;
+  font-size: 3vh;
+  color: black;
+  text-align: center;
+}
+
+.userCard {
+  display: flex;
+  flex-direction: row;
+  padding: 1vh;
+  border-radius: 0.5vh;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+  height: 42vh;
+  width: 54vw;
+  margin: 2vh 0;
+}
+
+#petImage {
+  height: 42vh;
+  width: 42vh;
+  border-radius: 0.5vh;
+  object-fit: cover;
+}
+
+.info {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  width: calc(40vw - 22vh);
+  margin: 0vh 0 0 6vw;
+}
+
+.info p {
+  font-family: Nunito;
+  font-size: 2vh;
+  color: black;
+  margin: 0.8vh 0;
+}
+
+.info input {
+  background-color: red;
+  padding: 1.2vh 3vw;
+  font-family: Nunito;
+  color: white;
+  font-size: 1.8vh;
+  font-weight: 600;
+  border-width: 0;
+  border-radius: 0.5vh;
+  margin-top: 2vh;
+}
+
+.info input:active {
+  padding: 1vh 2.5vw;
+}
+
+form {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+}
