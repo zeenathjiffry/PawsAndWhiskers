@@ -103,7 +103,7 @@
                         <p><b>Date joined: </b><?php echo date('Y-m-d', strtotime($user['date_joined'])); ?></p>
                         <form action="./adminManagement.php" method="POST">
                             <input type="hidden" name="user_id" value="<?php echo $user['admin_id']; ?>">
-                            <input type="submit" value="Delete this user" name="delete" class="deleteBtn">
+                            <input type="submit" value="Remove this admin" name="delete" class="deleteBtn">
                         </form>
                     </div>
                 </div>
