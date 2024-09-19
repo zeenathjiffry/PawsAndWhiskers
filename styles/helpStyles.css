@@ -1,0 +1,59 @@
+@import url("https://fonts.googleapis.com/css2?family=Smythe&display=swap");
+@import url("https://fonts.googleapis.com/css2?family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap");
+
+body {
+  background-color: rgb(255, 121, 0);
+  padding: 1vh;
+  margin: 0;
+}
+
+.container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background-color: white;
+  height: 96vh;
+  width: calc(100vw - 4vh);
+  border-radius: 0.5vh;
+  padding: 1vh;
+}
+
+.sub-container {
+  display: flex;
+  flex-direction: row;
+  width: calc(100vw - 6vh);
+  height: 88vh;
+  border-radius: 0.5vh;
+  padding: 1vh;
+  box-shadow: 0.1vw 0.2vh 1vh rgba(30, 20, 10, 0.25);
+}
+
+img {
+  height: 88vh;
+  width: 36vw;
+  border-radius: 0.5vh;
+  object-fit: cover;
+}
+
+.content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  margin-left: 1vh;
+  padding: 0 3vw;
+}
+
+.content h1 {
+  font-family: Nunito;
+  font-size: 5vh;
+  color: rgb(30, 20, 10);
+  margin: 2vh 0 3vh 0;
+}
+
+p {
+  font-family: Nunito;
+  font-size: 2.3vh;
+  color: black;
+  text-align: center;
+}
