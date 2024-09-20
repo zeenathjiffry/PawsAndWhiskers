@@ -1,5 +1,9 @@
 <?php
     include('../utils/redirect.php');
+
+    if (isset($_GET['email-sent']) && $_GET['email-sent'] === 'yes') {
+        echo "<script>alert('Email sent successfully. We will contact you short after');</script>";
+    }
 ?>
 
 <!DOCTYPE html>

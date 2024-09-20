@@ -62,7 +62,7 @@
 </head>
 <body>
    <div class="mainContainer" id="mainContainer">
-        <div class="navigationBarContainer">
+        <div class="navigationBarContainer" id="navigationBarContainer">
             <h3>Paws and Whiskers</h3>
             <ul class="navigationBar">
                 <li><a href="./home.php">Home</a></li>
