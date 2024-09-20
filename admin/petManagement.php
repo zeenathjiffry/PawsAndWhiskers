@@ -20,8 +20,8 @@
         }
     }
 
-    if (isset($_POST['edit'])) {
-        echo "edit";
+    if (isset($_GEt['updateSuccess']) && $_GET['updateSuccess'] == 'yes') {
+        echo "<script>alert('Successful update');</script>";
     }
 
     $conn->close();

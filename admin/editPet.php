@@ -3,7 +3,7 @@
     include('../config/db_connect.php');
 
     $errMsgPhp = '';
-    $pet_id = '';
+    // $pet_id = '';
     $row = [];
 
     if (isset($_GET['pet_id'])) {
@@ -20,6 +20,7 @@
     }
 
     if (isset($_POST['submit'])) {
+        $pet_id = (int)$_POST['pet_id'];
         $name = trim($_POST['name']);
         $type = trim($_POST['type']);
         $estAge = trim($_POST['estAge']);
@@ -44,9 +45,8 @@
     
         $result2 = mysqli_query($conn, $sql2);
 
-        if ($result2 === TRUE) {
-            // header("Location: ./petManagement.php");
-            echo "<script>alert('Successfully updated profile');</script>";
+        if ($result2) {
+            header("Location: ./petManagement.php?updateSuccess=yes");
         } else {
             $errMsgPhp = "Error updating database. Please try again later";
         }
@@ -158,6 +158,7 @@
                     </div>
                     <div class="submitBtnContainer">
                         <input type="submit" value="Submit changes" class="btn" name="submit">
+                        <input type="hidden" name="pet_id" value="<?php echo $row['pet_id']; ?>">
                     </div>
                 </form>
             </div>

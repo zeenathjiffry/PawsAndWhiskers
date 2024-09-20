@@ -81,6 +81,7 @@
     <link rel="stylesheet" href="../styles/navigationBarStyles.css" type="text/css">
     <link rel="stylesheet" href="../styles/submitStyles.css" type="text/css">
     <link rel="stylesheet" href="../styles/errMsgStyles.css"> 
+    <link rel="stylesheet" href="../styles/noResultsFoundStyles.css"> 
 </head>
 <body>
     <div class="mainContainer" id="mainContainer">
