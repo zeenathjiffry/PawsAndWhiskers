@@ -120,7 +120,7 @@
                         <p><b>Gender: </b><?php echo $pet['gender']; ?></p>
                         <p><b>Estimated age: </b><?php echo $pet['estAge']; ?></p>
                         <p><b>rescued date: </b><?php echo date('Y-m-d', strtotime($pet['rescued_date'])); ?></p>
-                        <form action="./userManagement.php" method="POST">
+                        <form action="./submit.php" method="POST">
                             <input type="hidden" name="pet_id" value="<?php echo $pet['pet_id']; ?>">
                             <input type="submit" value="Not interested" name="notInterested" class="notInterested">
                         </form>

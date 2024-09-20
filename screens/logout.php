@@ -30,7 +30,7 @@
                 $_SESSION = array();
                 session_destroy();
 
-                header('Location: ../screens/notLoggedInDashboardStyles.php');
+                header('Location: ./notLoggedInDashboard.php');
             } else {
                 $errMsgPhp = 'Invalid password, try again';
             }

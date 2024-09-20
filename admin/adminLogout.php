@@ -30,7 +30,7 @@
                 $_SESSION = array();
                 session_destroy();
 
-                header('Location: ../index.php');
+                header('Location: ./index.php');
             } else {
                 $errMsgPhp = 'Invalid password, try again';
             }
@@ -73,7 +73,7 @@
                 </div>
                 <h1>Logout</h1>
                 <p id="errMsg"><?php echo $errMsgPhp; ?></p>
-                <form action="./profile.php" onsubmit="return authFormValidation()" method="POST">
+                <form action="./adminLogout.php" onsubmit="return authFormValidation()" method="POST">
                     <div class="inputContainer">
                         <label for="password">Password</label>
                         <input type="password" name="password" placeholder="Enter password" id="password">
