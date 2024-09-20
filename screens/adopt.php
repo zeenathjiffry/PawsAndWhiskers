@@ -10,12 +10,16 @@
     } else {
         return $quotient + 1;
     }
-}
+  }
 
     $sql = '';
     $errMsg = '';
     $numRows = '';
     $pets = [];
+
+    if (isset($_GET['mark-interested']) && $_GET['mark-interested'] === 'yes') {
+      echo "<script>alert('Marked as interested');</script>";
+    }
 
     if (isset($_POST['filter'])) {
       if ($_POST['type'] && $_POST['gender']) {
@@ -43,9 +47,6 @@
         $errMsgPhp = "Error: " . $conn->error;
      }
 
-    if (isset($_POST['interested'])) {
-      array_push($_SESSION['interested_pets'], $_POST['pet_id']);
-    }
 ?>
 
 <!DOCTYPE html>
@@ -110,12 +111,8 @@
                 <div class="infoContainer">
                   <p class="infoName"><?php echo $pet['name']; ?></p>
                   <p class="info">About <?php echo $pet['estAge']; ?> years old</p>
-                  <p class="info">Gender: <?php echo $pet['estAge']; ?></p>
-                  <!-- <form action="./adopt.php" method="post">
-                    <input type="hidden" name="pet_id" value="<?php echo $pet['pet_id']; ?>">
-                    <input type="submit" value="Interested" id="interested" name="interested">
-                  </form> -->
-                  <a href="./petInfo.php" id="interested">Interested</a>
+                  <p class="info">Gender: <?php echo $pet['gender']; ?></p>
+                  <a href="./viewPetProfile.php?pet_id=<?php echo $pet['pet_id']; ?>" id="viewProfile">View profile</a>
                 </div>
               </div>
             <?php endforeach; ?>

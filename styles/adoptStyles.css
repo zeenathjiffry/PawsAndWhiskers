@@ -117,7 +117,7 @@ body {
   margin: 0.5vh 0;
 }
 
-#interested {
+#viewProfile {
   background-color: rgb(255, 121, 0);
   padding: 1vh 4vw;
   font-family: Nunito;
@@ -130,6 +130,6 @@ body {
   text-decoration: none;
 }
 
-#interested:active {
+#viewProfile:active {
   padding: 0.8vh 3.5vw ;
 }
