@@ -50,7 +50,7 @@
            </ul>
         </div>
         <div class="content">
-            <h1>User management</h1>
+            <h1>Pet management</h1>
             <form action="./petManagement.php" method="POSt" class="searchBarContainer" onsubmit="return searchValidation()">
                 <input type="text" name="search" placeholder="Search user" id="searchBox">
                 <input type="submit" name="submit" value="Search" class="btn">
